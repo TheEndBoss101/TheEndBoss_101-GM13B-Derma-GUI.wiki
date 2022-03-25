@@ -1,3 +1,4 @@
+# Commands
 The event system uses only console commands to be controlled. Its aim is to be practical and simple = little maintenance work.
 
 ![img](https://i.imgur.com/sNwqGrO.png) ``Shared Command`` ![img](https://i.imgur.com/18cor6U.png) ``Server Command`` ![img](https://i.imgur.com/DEGvkBi.png) ``Client Command``
@@ -17,3 +18,7 @@ The event system uses only console commands to be controlled. Its aim is to be p
 ![img](https://i.imgur.com/18cor6U.png) | gm13_tier | [Integer] | Changes the events tier. |
 
 Warning: in game some commands are displaying arguments of others and gm13_events_render_list doesn't work well, this will be fixed.
+
+# Extension Pack Commands
+![img](https://i.imgur.com/DEGvkBi.png) | cgm13d_vgui | | Makes the developer gui pop up. |  
+![img](https://i.imgur.com/DEGvkBi.png) | cgm13d_devmode | | Toggles developer mode. |  
