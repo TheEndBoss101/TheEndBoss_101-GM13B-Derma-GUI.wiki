@@ -1,7 +1,7 @@
 # Commands
 The event system uses only console commands to be controlled. Its aim is to be practical and simple = little maintenance work.
 
-![img](https://github.com/TheEndBoss-101/Teb-gm13b-Developer-Gui/tree/master/img/shared.png) ``Shared Command`` ![img](https://github.com/TheEndBoss-101/Teb-gm13b-Developer-Gui/tree/master/img/server.png) ``Server Command`` ![img](https://github.com/TheEndBoss-101/Teb-gm13b-Developer-Gui/tree/master/img/client.png) ``Client Command``
+![img](https://i.imgur.com/sNwqGrO.png) ``Shared Command`` ![img](https://i.imgur.com/18cor6U.png) ``Server Command`` ![img](https://i.imgur.com/DEGvkBi.png) ``Client Command``
 
 :white_medium_small_square: | Command | Arguments | Description | Options
 ------------ | ------------ | ------------- | ------------- | -------------
