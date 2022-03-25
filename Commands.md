@@ -20,5 +20,7 @@ The event system uses only console commands to be controlled. Its aim is to be p
 Warning: in game some commands are displaying arguments of others and gm13_events_render_list doesn't work well, this will be fixed.
 
 # Extension Pack Commands
-![img](https://i.imgur.com/DEGvkBi.png) | cgm13d_vgui | | Makes the developer gui pop up. |  
-![img](https://i.imgur.com/DEGvkBi.png) | cgm13d_devmode | | Toggles developer mode. |  
+:white_medium_small_square: | Command | Arguments | Description | Options
+------------ | ------------ | ------------- | ------------- | -------------
+![img](https://i.imgur.com/DEGvkBi.png) | cgm13d_vgui | | Makes the developer gui pop up. |
+![img](https://i.imgur.com/DEGvkBi.png) | cgm13d_devmode | | Toggles developer mode. |
